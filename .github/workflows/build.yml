@@ -10,8 +10,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: subosito/flutter-action@v2
-        with:
-          flutter-version: 'latest'
+        with
       - name: Install dependencies
         run: flutter pub get
       - name: Build APK
